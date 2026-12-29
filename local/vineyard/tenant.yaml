@@ -4,6 +4,8 @@ metadata:
   name: vineyard
 spec:
   shortName: vny
+  grafana:
+    enabled: true
   crossplane:
     compositionRevisionSelector:
       matchLabels:
